@@ -1,16 +1,32 @@
 <?php
 declare(strict_types=1);
+session_start();
+
+// Optional reset for testing: functions.php?reset=1
+if (isset($_GET["reset"])) {
+    unset($_SESSION["rollo_products"]);
+    header("Location: functions.php");
+    exit;
+}
 
 $rollo_products = [
     "Classic Cinnamon Roll (SOLO)" => [70, 24],
+    "Classic Cinnamon Roll (4PCS)" => [260, 14],
+    "Classic Cinnamon Roll (6PCS)" => [380, 12],
     "Cookie Dough Roll (SOLO)"       => [80, 8],
+    "Cookie Dough Roll (4PCS)"       => [300, 11],
+    "Cookie Dough Roll (6PCS)"       => [430, 7],
     "Biscoff Roll (SOLO)"            => [90, 5],
+    "Biscoff Roll (4PCS)"            => [340, 10],
+    "Biscoff Roll (6PCS)"            => [510, 6],
     "Oreo Roll (SOLO)"               => [85, 15],
+    "Oreo Roll (4PCS)"               => [320, 9],
+    "Oreo Roll (6PCS)"               => [480, 8],
     "Assorted Rolls (4PCS)"          => [320, 9],
-    "Classic Cinnamon Roll (6PCS)"   => [380, 12],
+    "Assorted Rolls (6PCS)"          => [450, 13],
 ];
 
-if (!isset($_SESSION["rollo_products"])) {
+if (!isset($_SESSION["rollo_products"]) || count($_SESSION["rollo_products"]) !== count($rollo_products)) {
     $_SESSION["rollo_products"] = $rollo_products;
 } else {
     $rollo_products = $_SESSION["rollo_products"];
@@ -80,7 +96,10 @@ include "header.php";
         ?>
     </table>
 
-    <p><a href="index.php">Back to Order Page</a></p>
+    <p>
+        <a class="nav-btn" href="index.php">Back to Order Page</a>
+        <a class="nav-btn" href="functions.php?reset=1">Reset Stock</a>
+    </p>
 </div>
 
 <?php include "footer.php"; ?>

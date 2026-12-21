@@ -17,19 +17,19 @@ $default_rollo_products = [
 
 $menu_to_stock_key = [
     "CLASSIC_SOLO" => "Classic Cinnamon Roll (SOLO)",
-    "CLASSIC_4"    => "Assorted Rolls (4PCS)",
+    "CLASSIC_4"    => "Classic Cinnamon Roll (4PCS)",
     "CLASSIC_6"    => "Classic Cinnamon Roll (6PCS)",
     "COOKIE_SOLO"  => "Cookie Dough Roll (SOLO)",
-    "COOKIE_4"     => "Assorted Rolls (4PCS)",
-    "COOKIE_6"     => "Classic Cinnamon Roll (6PCS)",
+    "COOKIE_4"     => "Cookie Dough Roll (4PCS)",
+    "COOKIE_6"     => "Cookie Dough Roll (6PCS)",
     "BISCOFF_SOLO" => "Biscoff Roll (SOLO)",
-    "BISCOFF_4"    => "Assorted Rolls (4PCS)",
-    "BISCOFF_6"    => "Classic Cinnamon Roll (6PCS)",
+    "BISCOFF_4"    => "Biscoff Roll (4PCS)",
+    "BISCOFF_6"    => "Biscoff Roll (6PCS)",
     "OREO_SOLO"    => "Oreo Roll (SOLO)",
-    "OREO_4"       => "Assorted Rolls (4PCS)",
-    "OREO_6"       => "Classic Cinnamon Roll (6PCS)",
+    "OREO_4"       => "Oreo Roll (4PCS)",
+    "OREO_6"       => "Oreo Roll (6PCS)",
     "ASSORTED_4"   => "Assorted Rolls (4PCS)",
-    "ASSORTED_6"   => "Classic Cinnamon Roll (6PCS)",
+    "ASSORTED_6"   => "Assorted Rolls (6PCS)",
 ];
 
 if (!isset($_SESSION["rollo_products"])) {
