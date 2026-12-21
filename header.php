@@ -16,6 +16,20 @@
             margin: 0;
             padding: 20px;
         }
+        .brand-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .brand-logo {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+        .brand-header h1 {
+            margin: 0;
+        }
         .container {
             max-width: 650px;
             margin: auto;
@@ -47,6 +61,27 @@
             border: none;
             cursor: pointer;
             font-weight: bold;
+        }
+        .nav-bar {
+            display: flex;
+            gap: 10px;
+            margin: 12px 0;
+        }
+        .nav-btn {
+            display: inline-block;
+            padding: 8px 14px;
+            background: #f6ede6;
+            color: #5c3a28;
+            text-decoration: none;
+            border: 1px solid #d8c7ba;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        .nav-btn:hover {
+            background: #8c583a;
+            color: #ffffff;
+            border-color: #8c583a;
         }
         table {
             width: 100%;
@@ -85,6 +120,13 @@
 </head>
 <body>
 <div class="container">
-    <h1>Rollo</h1>
+    <div class="brand-header">
+        <img src="finalRolloLogo.png" alt="Rollo logo" class="brand-logo">
+        <h1>Rollo</h1>
+    </div>
     <p class="note">Rolling sweetness your way! ˚.✦ ⵢ₊˚.₍ᐢ..ᐢ₎⊹ ˓𓄹 ָ࣪ ⸰</p>
+    <nav class="nav-bar">
+        <a class="nav-btn" href="index.php">Order</a>
+        <a class="nav-btn" href="functions.php">Stock Control</a>
+    </nav>
     <hr>
